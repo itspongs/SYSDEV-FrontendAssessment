@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+html {
+    font-family: var(--font-geist-sans);
+}
+
+body{
+    margin: 6px;
+    padding: 0;
+    background-color: #08090a;
+    font-family: inherit;
+}
