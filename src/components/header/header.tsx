@@ -24,12 +24,12 @@ export default function Header(){
                 <div className="hidden md:flex items-center text-[#8a8f98]">
                     <nav aria-label="Main Navigation">
                         <ul className="flex items-center">
-                            <li><a className="hover:text-white hover:bg-[#1c1c1d] rounded-full py-[7px] px-[13px] transition-colors duration-100 text-[13px]">Product</a></li>
-                            <li><a className="hover:text-white hover:bg-[#1c1c1d] rounded-full py-[7px] px-[13px] transition-colors duration-100 text-[13px]">Resources</a></li>
-                            <li><a className="hover:text-white hover:bg-[#1c1c1d] rounded-full py-[7px] px-[13px] transition-colors duration-100 text-[13px]">Customers</a></li>
-                            <li><a className="hover:text-white hover:bg-[#1c1c1d] rounded-full py-[7px] px-[13px] transition-colors duration-100 text-[13px]">Pricing</a></li>
-                            <li className="hidden lg:block"><a className="hover:text-white hover:bg-[#1c1c1d] rounded-full py-[7px] px-[13px] transition-colors duration-100 text-[13px]">Now</a></li>
-                            <li><a className="hover:text-white hover:bg-[#1c1c1d] rounded-full py-[7px] px-[13px] transition-colors duration-100 text-[13px]">Contact</a></li>
+                            <li><a className="hover:text-white hover:bg-[#1c1c1d] rounded-full py-[7px] px-[13px] transition-colors duration-100 text-[13px] cursor-pointer">Product</a></li>
+                            <li><a className="hover:text-white hover:bg-[#1c1c1d] rounded-full py-[7px] px-[13px] transition-colors duration-100 text-[13px] cursor-pointer">Resources</a></li>
+                            <li><a className="hover:text-white hover:bg-[#1c1c1d] rounded-full py-[7px] px-[13px] transition-colors duration-100 text-[13px] cursor-pointer">Customers</a></li>
+                            <li><a className="hover:text-white hover:bg-[#1c1c1d] rounded-full py-[7px] px-[13px] transition-colors duration-100 text-[13px] cursor-pointer">Pricing</a></li>
+                            <li className="hidden lg:block"><a className="hover:text-white hover:bg-[#1c1c1d] rounded-full py-[7px] px-[13px] transition-colors duration-100 text-[13px] cursor-pointer">Now</a></li>
+                            <li><a className="hover:text-white hover:bg-[#1c1c1d] rounded-full py-[7px] px-[13px] transition-colors duration-100 text-[13px] cursor-pointer">Contact</a></li>
                         </ul>
                     </nav>
                     <div className="w-px h-4 bg-[#28282a] mx-3 inline-block align-middle" />
