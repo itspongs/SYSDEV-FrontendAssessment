@@ -13,7 +13,7 @@ export default function IntegrationCard({ name, description, logo }: Integration
             <div className="py-8 px-2 flex justify-center items-center w-full h-[240px] md:h-[230px]">
                 <Image
                     src={logo}
-                    alt="GitHub Logo"
+                    alt="Logo"
                     width={64}
                     height={64}
                     className="mx-auto my-auto align-center invert w-27 h-27 p-4 shrink-0"
@@ -27,7 +27,7 @@ export default function IntegrationCard({ name, description, logo }: Integration
                     <p className="text-white text-[17px] font-medium tracking-normal line-clamp-2">
                         {description}
                     </p>
-                    <button className="shrink-0 bg-transparent border border-[#28282a] text-white h-10 w-10 rounded-full flex items-center justify-center group-hover:bg-[#28282a]">
+                    <button className="shrink-0 bg-transparent border border-[#28282a] text-white h-10 w-10 rounded-full flex items-center justify-center group-hover:bg-[#28282a] cursor-pointer">
                         <Image 
                             src={arrowButton} 
                             alt="Arrow Button" 

@@ -2,9 +2,9 @@ import IntegrationCard from '@/src/components/integration/IntegrationCard';
 import { integrations } from '../components/integration/integrations';
 
 export default function Home() {
+
   return (
-    <>
-    <div className="flex items-center flex-col gap-4 w-full my-36">
+    <div className="flex items-center flex-col gap-4 w-full my-[80px] px-[6px]">
       <p className="text-[#8a8f98] text-[14px] font-medium tracking-normal"> 
         <a 
           className="hover:text-white transition-colors duration-100 group text-[14px]" 
@@ -25,12 +25,10 @@ export default function Home() {
             logo={item.logo}
             />
           ))}
-        
         </div>
       </div>
       
     </div>
-    </>
     
   );
 }
