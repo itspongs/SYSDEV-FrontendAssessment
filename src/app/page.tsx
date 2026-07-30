@@ -23,6 +23,7 @@ export default function Home() {
             name={item.name}
             description={item.description}
             logo={item.logo}
+            href={item.href}
             />
           ))}
         </div>

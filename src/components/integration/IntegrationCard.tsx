@@ -5,11 +5,12 @@ type IntegrationCardProps = {
     name: string
     description: string
     logo: StaticImageData
+    href: string
 }
 
-export default function IntegrationCard({ name, description, logo }: IntegrationCardProps) {
+export default function IntegrationCard({ name, description, logo, href }: IntegrationCardProps) {
     return (
-        <a className="bg-[#151616] border-1 border-[#28282a] rounded-xl block cursor-pointer hover:bg-[#1c1c1f] transition-colors group w-full">
+        <a href={href} className="bg-[#151616] border-1 border-[#28282a] rounded-xl block cursor-pointer hover:bg-[#1c1c1f] transition-colors group w-full">
             <div className="py-8 px-2 flex justify-center items-center w-full h-[240px] md:h-[230px]">
                 <Image
                     src={logo}
