@@ -4,7 +4,7 @@ import Image from "next/image";
 import LinearLogo from "@/src/assets/logos/wordmark-light.png"
 import NavBar from "@/src/assets/icons/navbar.png"
 import { useState } from "react"
-import MobileMenu from "./MobileMenu"
+import MobileMenu from "./HeaderMobile"
 
 export default function Header(){
     const [isOpen, setIsOpen] = useState(false)
