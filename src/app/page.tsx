@@ -1,8 +1,7 @@
 import IntegrationCard from '@/src/components/integration/IntegrationCard';
-import { integrations } from '../components/integration/integrations';
+import { integrations } from '../data/integrations';
 
 export default function Home() {
-
   return (
     <div className="flex items-center flex-col gap-4 w-full my-[80px] px-[6px]">
       <p className="text-[#8a8f98] text-[14px] font-medium tracking-normal"> 
@@ -28,7 +27,6 @@ export default function Home() {
           ))}
         </div>
       </div>
-      
     </div>
     
   );
