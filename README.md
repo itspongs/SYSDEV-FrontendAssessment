@@ -1,36 +1,31 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# SysDev Front-end Development Assessment - By Joseph James P. Pungyan (BSCS-2B)
 
-## Getting Started
+A  **Linear Essentials Integration - Linear page** replication using Next.js and Typescript, along with Tailwind CSS for styling.
 
-First, run the development server:
-
+## Run the Project Locally
+First, open in terminal and input:
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) with your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+You may do production check by inputting:
+```bash
+npm run build
+npm run start
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### You may also open this project online
+This project was depolyed with vercel and you may open it at [`https://sysdev-frontend-pungyan.vercel`](https://sysdev-frontend-pungyan.vercel)
 
-## Learn More
+## Screen Sizes tested
+The responsive layout was tested from desktop (`1440px`, `1024px`), tablet (`768px`), and mobile (`425px`, `375`, `320`) widths
 
-To learn more about Next.js, take a look at the following resources:
+## Notes
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- All six integration cards are clickable and are loaded from Linear's public web asset URLs. The ***Figma Integration*** serves as the **Stage 2** page can be accessed locally at `/integrations/figma`.
+- This is my first time using `Next.js` as it is highly recommended and I have to explore outside of my comfort zone, I had good experience with it as I have programming background with `React`.
+- This is also the first time using `Tailwind CSS` for styling. Although I had a hard time getting used to it, I needed help with AI for assistance in converting traditional CSS into the appropriate Tailwind CSS classes and I'm slowly learning how to use it.
+- The biggest challenge I encountered during this assessment was properly adjusting the paddings and margins of the contents within each `<div>` contents, especially the ones that needed `clamp` and `calc`. I needed help with AI with these. 
