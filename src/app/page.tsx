@@ -12,7 +12,9 @@ export default function Home() {
         </a> / Essentials
       </p>
       <div>
-        <h1 className="text-[32px] sm:text-[38px] lg:text-[45px] m-1 text-center font-semibold text-white tracking-tight leading-none">Key integrations to enhance <br />your Linear experience</h1>
+        <h1 className="text-[27px] px-4 sm:text-[28px] md:text-[38px] lg:text-[45px] sm:px-0 md:px-0 m-1 mx-auto max-w-[min(100%,420px)] md:max-w-none text-center font-semibold text-white tracking-tight leading-[1.05]">
+          Key integrations to enhance <br />your Linear experience
+        </h1>
       </div>
       <div className="w-full pt-5 md:pt-20 px-[clamp(18px,calc((100vw-1200px)/2),250px)]">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:max-w-[1024px] lg:mx-auto">

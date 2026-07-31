@@ -12,7 +12,7 @@ export default function Header(){
     return (
         <header className="sticky top-0 z-50 w-full h-18 flex items-center backdrop-blur-lg border-b border-[#28282a]" 
         style={{ background: 'linear-gradient(180deg, var(--header-bg) 0%, color-mix(in oklab, var(--header-bg) 100%, transparent 30%) 100%)' }}>
-            <div className="flex items-center justify-between w-full px-[clamp(0px,calc((100vw-1024px)/2),87px)] mx-[35px]">
+            <div className="flex items-center justify-between w-full px-4 md:px-[clamp(0px,calc((100vw-1024px)/2),87px)] md:mx-[35px]">
                 <Image
                     src={LinearLogo}
                     alt="Linear Logo"
@@ -41,20 +41,20 @@ export default function Header(){
                     </button>
                 </div>
 
-                <div className="md:hidden flex items-center gap-2 text-[#8a8f98]">
-                    <button className="hover:text-white hover:bg-[#1c1c1d] rounded-full py-[7px] px-[13px] transition-colors duration-100 text-[13px] cursor-pointer">
+                <div className="md:hidden flex items-center justify-end gap-3 text-[#8a8f98]">
+                    <button className="hover:text-white hover:bg-[#1c1c1d] rounded-full py-2 px-3 transition-colors duration-100 text-[11px] sm:text-[12px] whitespace-nowrap cursor-pointer">
                         Log in
                     </button>
-                    <button className="text-black bg-[#e5e5e6] hover:bg-white rounded-full py-[7px] px-[13px] transition-colors duration-100 text-[13px] cursor-pointer">
+                    <button className="text-black bg-[#e5e5e6] hover:bg-white rounded-full py-2 px-3 transition-colors duration-100 text-[11px] sm:text-[12px] whitespace-nowrap cursor-pointer">
                         Sign up
                     </button>
-                    <button className="text-[#8a8f98]" onClick={() => setIsOpen(!isOpen)}>
+                    <button className="text-[#8a8f98] p-2 ml-1" onClick={() => setIsOpen(!isOpen)}>
                         <Image 
                             src={NavBar}
                             alt="Menu"
                             width={24}
                             height={24}
-                            className="invert ml-5 p-[1px] w-5 h-5 cursor-pointer"
+                            className="invert w-5 h-5 cursor-pointer"
                         />
                     </button>
                 </div>
