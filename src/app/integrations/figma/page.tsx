@@ -1,6 +1,10 @@
 import Panel from "@/src/components/panel/Panel"
 import IntegrationDescription from "@/src/components/integration/IntegrationDescription"
 
+export const metadata = {
+  title: "Figma Integration | Linear"
+}
+
 export default function FigmaIntegration() {
 
     return (
