@@ -2,11 +2,11 @@
 
 import Image from "next/image"
 import { useState } from "react"
-import figma1 from "@/src/assets/integrations/figma-1.avif"
-import figma2 from "@/src/assets/integrations/figma-2.avif"
-import figma3 from "@/src/assets/integrations/figma-3.avif"
-import arrowButtonLeft from '@/src/assets/icons/arrow-button-left.png'
-import arrowButtonRight from '@/src/assets/icons/arrow-button-right.png'
+import figma1 from "@/assets/integrations/figma-1.avif"
+import figma2 from "@/assets/integrations/figma-2.avif"
+import figma3 from "@/assets/integrations/figma-3.avif"
+import arrowButtonLeft from '@/assets/icons/arrow-button-left.png'
+import arrowButtonRight from '@/assets/icons/arrow-button-right.png'
 
 export default function IntegrationDescription(){
     const slides = [

@@ -1,4 +1,4 @@
-import IntegrationCard from '@/src/components/integration/IntegrationCard';
+import IntegrationCard from '@/components/integration/IntegrationCard';
 import { integrations } from '../data/integrations';
 
 export default function Home() {

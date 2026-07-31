@@ -1,6 +1,6 @@
 import Image from "next/image"
-import FigmaLogo from "@/src/assets/logos/figma-colored.avif"
-import Verified from "@/src/assets/icons/verified.png"
+import FigmaLogo from "@/assets/logos/figma-colored.avif"
+import Verified from "@/assets/icons/verified.png"
 
 export default function Panel(){
     return (

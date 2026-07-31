@@ -1,4 +1,4 @@
-import Header from '@/src/components/header/Header';
+import Header from '@/components/header/Header';
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";

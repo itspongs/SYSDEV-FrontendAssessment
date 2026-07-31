@@ -1,9 +1,9 @@
-import github from '@/src/assets/logos/github.png'
-import slack from '@/src/assets/logos/slack.png'
-import gitlab from '@/src/assets/logos/gitlab.png'
-import figma from '@/src/assets/logos/figma.png'
-import intercom from '@/src/assets/logos/intercom.png'
-import googleSheets from '@/src/assets/logos/google-sheets.png'
+import github from '@/assets/logos/github.png'
+import slack from '@/assets/logos/slack.png'
+import gitlab from '@/assets/logos/gitlab.png'
+import figma from '@/assets/logos/figma.png'
+import intercom from '@/assets/logos/intercom.png'
+import googleSheets from '@/assets/logos/google-sheets.png'
 
 export const integrations = [
     { 

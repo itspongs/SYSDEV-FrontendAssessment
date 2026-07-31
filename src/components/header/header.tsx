@@ -1,8 +1,8 @@
 "use client"
 
 import Image from "next/image";
-import LinearLogo from "@/src/assets/logos/wordmark-light.png"
-import NavBar from "@/src/assets/icons/navbar.png"
+import LinearLogo from "@/assets/logos/wordmark-light.png"
+import NavBar from "@/assets/icons/navbar.png"
 import { useState } from "react"
 import MobileMenu from "./HeaderMobile"
 
