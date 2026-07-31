@@ -1,5 +1,5 @@
 import Image, { StaticImageData } from "next/image"
-import arrowButton from '@/src/assets/icons/arrow-button.png'
+import arrowButton from '@/src/assets/icons/arrow-button-right.png'
 
 type IntegrationCardProps = {
     name: string
